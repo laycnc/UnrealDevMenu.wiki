@@ -1,4 +1,4 @@
 # Welcome to the UnrealDevMenu wiki!
 
 
-[デバッグパラメータ](./デバッグパラメータ.md)
+[デバッグパラメータ](https://github.com/laycnc/UnrealDevMenu/wiki/%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%83%91%E3%83%A9%E3%83%A1%E3%83%BC%E3%82%BF)
