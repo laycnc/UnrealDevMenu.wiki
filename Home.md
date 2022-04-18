@@ -1,1 +1,4 @@
-Welcome to the UnrealDevMenu wiki!
+# Welcome to the UnrealDevMenu wiki!
+
+
+[デバッグパラメータ](./デバッグパラメータ.md)
